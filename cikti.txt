@@ -1,0 +1,84 @@
+C:\Users\oztur\PycharmProjects\GoruntuSınıflandırmaUcuncuOdev\.venv\Scripts\python.exe C:\Users\oztur\PycharmProjects\GoruntuSınıflandırmaUcuncuOdev\main.py 
+2026-01-31 18:05:06.222602: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-31 18:05:20.783154: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Found 2301 images belonging to 10 classes.
+Found 1025 images belonging to 10 classes.
+2026-01-31 18:05:26.969679: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/vgg16/vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5
+58889256/58889256 ━━━━━━━━━━━━━━━━━━━━ 12s 0us/step
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/resnet/resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5
+94765736/94765736 ━━━━━━━━━━━━━━━━━━━━ 20s 0us/step
+
+===== CNN EĞİTİLİYOR =====
+Epoch 1/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 305s 4s/step - accuracy: 0.2177 - loss: 2.6971 - val_accuracy: 0.1502 - val_loss: 2.2871
+Epoch 2/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 285s 4s/step - accuracy: 0.2851 - loss: 1.9284 - val_accuracy: 0.1678 - val_loss: 2.2512
+Epoch 3/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 227s 3s/step - accuracy: 0.2847 - loss: 1.8996 - val_accuracy: 0.1522 - val_loss: 2.2208
+Epoch 4/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 282s 4s/step - accuracy: 0.3142 - loss: 1.8445 - val_accuracy: 0.2488 - val_loss: 2.0338
+Epoch 5/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 278s 4s/step - accuracy: 0.3068 - loss: 1.8354 - val_accuracy: 0.3239 - val_loss: 1.8811
+Epoch 6/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 214s 3s/step - accuracy: 0.3199 - loss: 1.7809 - val_accuracy: 0.3385 - val_loss: 1.8323
+Epoch 7/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 201s 3s/step - accuracy: 0.3216 - loss: 1.7564 - val_accuracy: 0.4722 - val_loss: 1.5788
+Epoch 8/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 196s 3s/step - accuracy: 0.3525 - loss: 1.7012 - val_accuracy: 0.5112 - val_loss: 1.5082
+Epoch 9/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 224s 3s/step - accuracy: 0.3512 - loss: 1.6728 - val_accuracy: 0.4966 - val_loss: 1.4373
+Epoch 10/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 247s 3s/step - accuracy: 0.3694 - loss: 1.6476 - val_accuracy: 0.5395 - val_loss: 1.3937
+
+===== VGG16 EĞİTİLİYOR =====
+Epoch 1/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 1315s 18s/step - accuracy: 0.3146 - loss: 1.9895 - val_accuracy: 0.5278 - val_loss: 1.4515
+Epoch 2/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 931s 13s/step - accuracy: 0.5163 - loss: 1.4402 - val_accuracy: 0.6195 - val_loss: 1.1548
+Epoch 3/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 916s 13s/step - accuracy: 0.5941 - loss: 1.2404 - val_accuracy: 0.6868 - val_loss: 0.9771
+Epoch 4/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 928s 13s/step - accuracy: 0.6432 - loss: 1.1056 - val_accuracy: 0.7346 - val_loss: 0.8564
+Epoch 5/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 991s 14s/step - accuracy: 0.6593 - loss: 1.0270 - val_accuracy: 0.7405 - val_loss: 0.8105
+Epoch 6/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 1134s 16s/step - accuracy: 0.6997 - loss: 0.9300 - val_accuracy: 0.7473 - val_loss: 0.7837
+Epoch 7/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 1123s 16s/step - accuracy: 0.7145 - loss: 0.8682 - val_accuracy: 0.7502 - val_loss: 0.7839
+Epoch 8/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 952s 13s/step - accuracy: 0.7101 - loss: 0.8642 - val_accuracy: 0.7610 - val_loss: 0.7209
+Epoch 9/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 977s 14s/step - accuracy: 0.7310 - loss: 0.8230 - val_accuracy: 0.7659 - val_loss: 0.7123
+Epoch 10/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 1222s 17s/step - accuracy: 0.7362 - loss: 0.8078 - val_accuracy: 0.7698 - val_loss: 0.7226
+
+===== ResNet50 EĞİTİLİYOR =====
+Epoch 1/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 508s 7s/step - accuracy: 0.1095 - loss: 2.4600 - val_accuracy: 0.1298 - val_loss: 2.2856
+Epoch 2/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 537s 7s/step - accuracy: 0.1504 - loss: 2.2871 - val_accuracy: 0.0829 - val_loss: 2.3012
+Epoch 3/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 606s 8s/step - accuracy: 0.1173 - loss: 2.2861 - val_accuracy: 0.1132 - val_loss: 2.2791
+Epoch 4/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 604s 8s/step - accuracy: 0.1330 - loss: 2.2876 - val_accuracy: 0.1512 - val_loss: 2.2728
+Epoch 5/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 554s 8s/step - accuracy: 0.1339 - loss: 2.2850 - val_accuracy: 0.1600 - val_loss: 2.2647
+Epoch 6/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 575s 8s/step - accuracy: 0.1156 - loss: 2.2823 - val_accuracy: 0.1561 - val_loss: 2.2609
+Epoch 7/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 625s 9s/step - accuracy: 0.1226 - loss: 2.2856 - val_accuracy: 0.1434 - val_loss: 2.2537
+Epoch 8/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 436s 6s/step - accuracy: 0.1213 - loss: 2.2868 - val_accuracy: 0.1493 - val_loss: 2.2700
+Epoch 9/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 385s 5s/step - accuracy: 0.1282 - loss: 2.2807 - val_accuracy: 0.1620 - val_loss: 2.2569
+Epoch 10/10
+72/72 ━━━━━━━━━━━━━━━━━━━━ 426s 6s/step - accuracy: 0.1286 - loss: 2.2814 - val_accuracy: 0.1463 - val_loss: 2.2596
+
+===== MODEL PERFORMANSLARI =====
+SVM Accuracy:  0.4029
+KNN Accuracy:  0.2683
+CNN / VGG16 / ResNet50 sonuçları grafik üzerinden karşılaştırılmıştır.
+
+Process finished with exit code 0
